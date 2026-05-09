@@ -28,7 +28,7 @@
                     "name": "Fire",
                     "type": "Button",
                     "id": "3a7a6655-2f4b-4421-a9df-f923fb31cec5",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false

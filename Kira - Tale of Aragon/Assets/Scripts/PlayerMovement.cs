@@ -11,7 +11,6 @@ public class PlayerMovement : MonoBehaviour
     private Rigidbody2D rb;
     private Animator animator;
 
-
     // functions --------------------------------------------------------- 
     void Start()
     {
@@ -23,22 +22,30 @@ public class PlayerMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
         rb.linearVelocity = moveInput * moveSpeed;
+        
     }
 
     //movement
     public void Move(InputAction.CallbackContext context) {
 
-        animator.SetBool("isWalking", true);
+        moveInput = context.ReadValue<Vector2>();
 
-        if(context.canceled) {
-            animator.SetBool("isWalking", false);
+        if(moveInput != Vector2.zero) {
+            animator.SetBool("isWalking", true);
+
+            animator.SetFloat("InputX", moveInput.x);
+            animator.SetFloat("InputY", moveInput.y);
+
             animator.SetFloat("LastInputX", moveInput.x);
             animator.SetFloat("LastInputY", moveInput.y);
         }
-        moveInput = context.ReadValue<Vector2>();
-        animator.SetFloat("InputX", moveInput.x);
-        animator.SetFloat("InputY", moveInput.y);
+        else {
+            animator.SetBool("isWalking", false);
+        }
+        
+        
     }
 
 

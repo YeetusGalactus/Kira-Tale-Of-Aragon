@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PickUp : MonoBehaviour
 {
@@ -23,12 +24,22 @@ public class PickUp : MonoBehaviour
         if(Vector3.Distance(player.position, transform.position) <= minKeyTriggerDistance)
         {
             keyDialog.gameObject.SetActive(true);
-            print("in here!!");
+           
             //if user clicks E key, then pickup item and put in inventory.
         }
         else
         {
             keyDialog.gameObject.SetActive(false);
+        }
+    }
+
+    public void PickUpItem(InputAction.CallbackContext context) {
+
+        if(Vector3.Distance(player.position, transform.position) <= minKeyTriggerDistance)
+        {
+            Destroy(this.gameObject);
+           
+            //if user clicks E key, then pickup item and put in inventory.
         }
     }
 

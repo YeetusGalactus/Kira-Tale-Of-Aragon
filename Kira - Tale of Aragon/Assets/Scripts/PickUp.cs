@@ -8,6 +8,10 @@ public class PickUp : MonoBehaviour
     [SerializeField] GameObject keyDialog;
     [SerializeField] Transform player;
 
+    [SerializeField] PlayerHealth playerHealth;
+
+    [SerializeField] int healAmount = 5;
+
     [SerializeField] KeyCode pickupKey = KeyCode.E;
 
     [SerializeField] float minKeyTriggerDistance = 5.0f;
@@ -37,6 +41,7 @@ public class PickUp : MonoBehaviour
 
         if(Vector3.Distance(player.position, transform.position) <= minKeyTriggerDistance)
         {
+            playerHealth.ChangeHealth(healAmount);
             Destroy(this.gameObject);
            
             //if user clicks E key, then pickup item and put in inventory.

@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -11,6 +12,7 @@ public class PlayerMovement : MonoBehaviour
     private Rigidbody2D rb;
     private Animator animator;
 
+    private bool isKnockedBack; 
     // functions --------------------------------------------------------- 
     void Start()
     {
@@ -22,8 +24,10 @@ public class PlayerMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-
-        rb.linearVelocity = moveInput * moveSpeed;
+        if (isKnockedBack == false) {
+            rb.linearVelocity = moveInput * moveSpeed;
+        }
+            
         
     }
 
@@ -31,22 +35,32 @@ public class PlayerMovement : MonoBehaviour
     public void Move(InputAction.CallbackContext context) {
 
         moveInput = context.ReadValue<Vector2>();
-
-        if(moveInput != Vector2.zero) {
-            animator.SetBool("isWalking", true);
-
-            animator.SetFloat("InputX", moveInput.x);
-            animator.SetFloat("InputY", moveInput.y);
-
-            animator.SetFloat("LastInputX", moveInput.x);
-            animator.SetFloat("LastInputY", moveInput.y);
-        }
-        else {
-            animator.SetBool("isWalking", false);
-        }
         
+            if (moveInput != Vector2.zero) {
+                animator.SetBool("isWalking", true);
+
+                animator.SetFloat("InputX", moveInput.x);
+                animator.SetFloat("InputY", moveInput.y);
+
+                animator.SetFloat("LastInputX", moveInput.x);
+                animator.SetFloat("LastInputY", moveInput.y);
+            } else {
+                animator.SetBool("isWalking", false);
+            }
+             
         
     }
 
+    public void Knockback(Transform enemy, float force, float stunTime) {
+        isKnockedBack = true;
+        Vector2 direction = (transform.position - enemy.position).normalized;
+        rb.linearVelocity = direction * force;
+        StartCoroutine(KnockbackCounter(stunTime));
+    }
 
+    IEnumerator KnockbackCounter(float stunTime) {
+        yield return new WaitForSeconds(stunTime);
+        rb.linearVelocity = Vector2.zero;
+        isKnockedBack = false;
+    }
 }

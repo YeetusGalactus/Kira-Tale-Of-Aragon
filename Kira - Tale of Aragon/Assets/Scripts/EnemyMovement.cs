@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using NavMeshPlus.Extensions;
 using Unity.VisualScripting;
+using UnityEditor.Tilemaps;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -10,7 +11,7 @@ using UnityEngine.AI;
 public class EnemyMovement : MonoBehaviour
     
 {
-
+    //variables------------------------------------------------------------------------------------------
     //Will be a list of empty game objects that act as patrol points
     public List<Transform> patrolPoints;
     
@@ -27,10 +28,18 @@ public class EnemyMovement : MonoBehaviour
     [SerializeField] NavMeshAgent navigator;
     
     // "patrolling", "chasing", "attacking"
-    [SerializeField] string enemyState = "patrolling"; 
+    [SerializeField] string enemyState = "patrolling";
+
+    private int facingDirection = 1;
+    private Animator anim;
+
+    //variables------------------------------------------------------------------------------------------
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        anim = GetComponent<Animator>();
         navigator = GetComponent<NavMeshAgent>();
         navigator.updateRotation = false;
         navigator.updateUpAxis = false;
@@ -47,7 +56,7 @@ public class EnemyMovement : MonoBehaviour
         
     }
 
-    void performActionByState(string state)
+    public void performActionByState(string state)
     {
         if(state == "patrolling")
         {
@@ -55,12 +64,15 @@ public class EnemyMovement : MonoBehaviour
         }else if(state == "chasing" && player.position != initialPosition)
         {
             initialPosition = player.position;
+            if(player.position.x > transform.position.x && facingDirection == -1 || player.position.x < transform.position.x && facingDirection == 1) {
+                Flip();
+            }
             navigator.SetDestination(initialPosition);
             
         }
     }
 
-    void patrolLocations(List<Transform> patrolPoints)
+    public void patrolLocations(List<Transform> patrolPoints)
     {
         Transform currentPoint = patrolPoints[currentPatrolPoint];
 
@@ -74,7 +86,7 @@ public class EnemyMovement : MonoBehaviour
         }
     }
 
-    void handleStateSwitches()
+    public void handleStateSwitches()
     {
         if(enemyState == "chasing" && Vector3.Distance(player.position, transform.position) <= minDistanceFromPlayer)
         {
@@ -90,10 +102,14 @@ public class EnemyMovement : MonoBehaviour
         }
     }
 
+    void Flip() {
+        facingDirection *= -1;
+        transform.localScale = new Vector3(transform.localScale.x * -1, transform.localScale.y, transform.localScale.z);
+    }
 
 
     [ExecuteAlways]
-    void OnDrawGizmos()
+    public void OnDrawGizmos()
     {
         Gizmos.color = Color.blue;
         // Draws a wire sphere at the object's position

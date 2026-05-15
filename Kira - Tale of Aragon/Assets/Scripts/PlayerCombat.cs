@@ -8,6 +8,7 @@ public class PlayerCombat : MonoBehaviour
     public Transform attackPoint;
     public float weaponRange = 0.2f;
     public float knockbackForce = 10;
+    public float stunTime = 1;
     public LayerMask enemyLayer;
     public int damage = 1;
 
@@ -44,7 +45,7 @@ public class PlayerCombat : MonoBehaviour
 
         if (enemies.Length > 0) {
             enemies[0].GetComponent<EnemyHealth>().ChangeHealth(-damage);
-            enemies[0].GetComponent<EnemyKnockback>().Knockback(transform, knockbackForce);
+            enemies[0].GetComponent<EnemyKnockback>().Knockback(transform, knockbackForce, stunTime);
         }
     }
 

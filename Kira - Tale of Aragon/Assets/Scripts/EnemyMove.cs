@@ -1,4 +1,6 @@
 using Cinemachine.Utility;
+using System;
+using System.Collections.Generic;
 using UnityEditor.Tilemaps;
 using UnityEngine;
 using UnityEngine.UIElements;
@@ -21,6 +23,11 @@ public class EnemyMove : MonoBehaviour
     private Animator anim;
 
 
+    public List<Transform> patrolPoints;
+    public float patrolPointTolerance = 0.2f;
+    private int currentPatrolPoint = 0;
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -36,10 +43,46 @@ public class EnemyMove : MonoBehaviour
         if(attackCooldownTimer > 0) {
             attackCooldownTimer -= Time.deltaTime;
         }
-        if(enemyState == EnemyState.Chasing) {
-            Chase();
-        } else if (enemyState == EnemyState.Attacking) {
+        switch (enemyState) {
+            case EnemyState.Patrolling:
+                Patrol();
+                break;
+
+            case EnemyState.Chasing:
+                Chase();
+                break;
+
+            case EnemyState.Attacking:
+                rb.linearVelocity = Vector2.zero;
+                break;
+
+            case EnemyState.Idle:
+                rb.linearVelocity = Vector2.zero;
+                break;
+        }
+    }
+
+    void Patrol() {
+        if (patrolPoints.Count == 0) {
             rb.linearVelocity = Vector2.zero;
+            return;
+        }
+
+        Transform targetPoint = patrolPoints[currentPatrolPoint];
+
+        Vector2 direction = (targetPoint.position - transform.position).normalized;
+
+        rb.linearVelocity = direction * speed;
+
+        // Flip sprite
+        if (direction.x > 0 && facingDirection == -1 ||
+            direction.x < 0 && facingDirection == 1) {
+            Flip();
+        }
+
+        // Reached patrol point
+        if (Vector2.Distance(transform.position, targetPoint.position) < patrolPointTolerance) {
+            currentPatrolPoint = (currentPatrolPoint + 1) % patrolPoints.Count;
         }
     }
 
@@ -68,8 +111,9 @@ public class EnemyMove : MonoBehaviour
                 ChangeState(EnemyState.Chasing);
             } 
         } else {
-            rb.linearVelocity = Vector2.zero;
-            ChangeState(EnemyState.Idle);
+            player = null;
+
+            ChangeState(EnemyState.Patrolling);
         }
 
     }
@@ -81,6 +125,7 @@ public class EnemyMove : MonoBehaviour
 
     public enum EnemyState {
         Idle,
+        Patrolling,
         Chasing,
         Attacking
     }
@@ -92,10 +137,12 @@ public class EnemyMove : MonoBehaviour
             anim.SetBool("isChasing", false);
         } else if (enemyState == EnemyState.Attacking) {
             anim.SetBool("isAttacking", false);
+        } else if (enemyState == EnemyState.Patrolling) {
+            anim.SetBool("isPatrolling", false);
         }
 
 
-        enemyState = newState;
+            enemyState = newState;
 
         if (enemyState == EnemyState.Idle) {
             anim.SetBool("isIdle", true);
@@ -103,6 +150,8 @@ public class EnemyMove : MonoBehaviour
             anim.SetBool("isChasing", true);
         } else if (enemyState == EnemyState.Attacking) {
             anim.SetBool("isAttacking", true);
+        } else if (enemyState == EnemyState.Patrolling) {
+            anim.SetBool("isPatrolling", true);
         }
     }
 

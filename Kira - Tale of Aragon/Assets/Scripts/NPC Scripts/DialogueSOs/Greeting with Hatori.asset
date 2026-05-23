@@ -27,3 +27,4 @@ MonoBehaviour:
     text: No problem, you can borrow this spare sword. Here, take it and follow me!
   - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
     text: Lead the way...
+  options: []

@@ -17,6 +17,7 @@ public class PlayerCombat : MonoBehaviour
     private float timer;
 
     private void Update() {
+        
         if(timer > 0) {
             timer -= Time.deltaTime;
         }
@@ -25,6 +26,9 @@ public class PlayerCombat : MonoBehaviour
     public void Attack(InputAction.CallbackContext context) {
 
         if(context.performed) {
+            if (DialogueManager.Instance.isDialogueActive) {
+                return;
+            }
 
             if (timer <= 0) {
                 float lookX = anim.GetFloat("LastInputX");

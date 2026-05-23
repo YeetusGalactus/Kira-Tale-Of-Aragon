@@ -1,3 +1,5 @@
+using NUnit.Framework;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -6,7 +8,9 @@ public class NPC_Talk : MonoBehaviour
     private Rigidbody2D rb;
     private Animator anim;
     public Animator interactionAnim;
-    public DialogueSO dialogueSO;
+
+    public List<DialogueSO> conversations;
+    public DialogueSO currentConversation;
 
 
     private void Awake() {
@@ -33,7 +37,18 @@ public class NPC_Talk : MonoBehaviour
             if(DialogueManager.Instance.isDialogueActive) {
                 DialogueManager.Instance.AdvanceDialogue();
             } else {
-                DialogueManager.Instance.StartDialogue(dialogueSO);
+                CheckForNewConversation();
+                DialogueManager.Instance.StartDialogue(currentConversation);
+            }
+        }
+    }
+
+    private void CheckForNewConversation() {
+        for(int i = 0; i < conversations.Count; i++) {
+            var convo = conversations[i];
+            if(convo != null && convo.IsConditionMet()) {
+                conversations.RemoveAt(i);
+                currentConversation = convo;
             }
         }
     }

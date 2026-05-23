@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemSO
   itemName: Common Sword
   itemDescription: The standard issue sword used by Horaian Knights
-  icon: {fileID: -4151855597728089484, guid: 989e15f46f5d7f343973b94475ce5e9b, type: 3}
+  icon: {fileID: 2176143584593794007, guid: 89ccc06ba77aa8a4790d3105a3134f54, type: 3}
   isGold: 0
   currentHealth: 0
   maxHealth: 0

@@ -14,9 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemSO
   itemName: Healing Potion
   itemDescription: A warm refreshing beverage
-  icon: {fileID: -7515912385846383532, guid: 50f5c7d2fe3c277498557764c5ddfc43, type: 3}
+  icon: {fileID: -1333086307896101198, guid: 30de61eeeecfbec47b758e2d32688079, type: 3}
   isGold: 0
-  currentHealth: 10
+  stackSize: 3
+  currentHealth: 2
   maxHealth: 0
   speed: 0
   damage: 0

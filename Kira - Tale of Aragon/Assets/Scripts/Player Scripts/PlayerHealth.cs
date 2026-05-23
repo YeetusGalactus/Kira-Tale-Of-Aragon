@@ -23,4 +23,6 @@ public class PlayerHealth : MonoBehaviour
         UIHandler.instance.SetHealthValue(currentHealth / (float)maxHealth);
     }
 
+    
+
 }

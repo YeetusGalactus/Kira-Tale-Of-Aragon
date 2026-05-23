@@ -49,6 +49,7 @@ public class NPC_Talk : MonoBehaviour
             if(convo != null && convo.IsConditionMet()) {
                 conversations.RemoveAt(i);
                 currentConversation = convo;
+                break;
             }
         }
     }

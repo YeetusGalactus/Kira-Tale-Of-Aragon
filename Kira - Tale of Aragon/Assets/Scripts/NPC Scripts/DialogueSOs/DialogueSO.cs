@@ -36,17 +36,14 @@ public class DialogueSO : ScriptableObject
 
         if(requiredItems.Length > 0) {
             foreach (var item in requiredItems) {
-                //if(!InventoryManager.Instance.HasItem(item)) {
-                //return false;
-                //}
+                if(!InventoryManager.Instance.HasItem(item)) {
+                return false;
+                }
             }
         }
 
         return true;
     }
-
-    //check for items
-    //check for locations
 }
 
 [System.Serializable]

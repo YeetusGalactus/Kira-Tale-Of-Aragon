@@ -79,9 +79,9 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -7515912385846383532, guid: 50f5c7d2fe3c277498557764c5ddfc43, type: 3}
+  m_Sprite: {fileID: -1333086307896101198, guid: 30de61eeeecfbec47b758e2d32688079, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -199,4 +199,5 @@ MonoBehaviour:
   itemSO: {fileID: 0}
   sr: {fileID: 8958311610392241285}
   anim: {fileID: 5018764381286585200}
+  canBePickedUp: 1
   quantity: 1

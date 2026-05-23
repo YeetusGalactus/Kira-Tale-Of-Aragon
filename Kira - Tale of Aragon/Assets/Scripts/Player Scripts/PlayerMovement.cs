@@ -5,7 +5,7 @@ using UnityEngine.InputSystem;
 public class PlayerMovement : MonoBehaviour
 {
     // variables ---------------------------------------------------------
-    [SerializeField] private float moveSpeed = 5f;
+    [SerializeField] public float moveSpeed = 5f; // use to change player speed
     private Vector2 moveInput;
 
     //component references
@@ -25,6 +25,7 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
         if (isKnockedBack == false) {
+
             rb.linearVelocity = moveInput * moveSpeed;
         }
             

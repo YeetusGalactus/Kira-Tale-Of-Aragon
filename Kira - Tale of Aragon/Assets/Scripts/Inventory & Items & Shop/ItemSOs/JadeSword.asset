@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemSO
   itemName: Legendary Jade Sword
   itemDescription: The standard issue sword used by Horaian Knights
-  icon: {fileID: 6720749335918005457, guid: a4eac802ca9296c428b839a8dc46b0e3, type: 3}
+  icon: {fileID: -4213900190295367651, guid: fcaaecd529e98644cb44d48bb1fa54e0, type: 3}
   isGold: 0
   currentHealth: 0
   maxHealth: 0

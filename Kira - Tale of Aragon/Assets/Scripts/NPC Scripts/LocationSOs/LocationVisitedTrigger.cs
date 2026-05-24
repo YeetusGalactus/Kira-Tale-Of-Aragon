@@ -7,7 +7,7 @@ public class LocationVisitedTrigger : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision) {
         if(collision.CompareTag("Player")) {
-            LocationHistoryTracker.Instance.RecordLocation(locationVisited);
+            GameManager.Instance.LocationHistoryTracker.RecordLocation(locationVisited);
             if(destroyOnTouch) {
                 Destroy(gameObject);
             }

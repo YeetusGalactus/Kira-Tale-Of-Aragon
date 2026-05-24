@@ -8,7 +8,6 @@ using UnityEngine.InputSystem;
 public class DialogueManager : MonoBehaviour
 {
 
-    public static DialogueManager Instance;
 
     [Header("UI References")]
     public CanvasGroup canvasGroup;
@@ -24,11 +23,6 @@ public class DialogueManager : MonoBehaviour
 
 
     public void Awake() {
-        if (Instance == null) {
-            Instance = this;
-        } else {
-            Destroy(gameObject);
-        }
         canvasGroup.alpha = 0;
         canvasGroup.interactable = false;
         canvasGroup.blocksRaycasts = false;
@@ -102,7 +96,7 @@ public class DialogueManager : MonoBehaviour
     private void ShowDialogue() {
         DialogueLine line = currentDialogue.lines[dialogueIndex];
 
-        DialogueHistoryTracker.Instance.RecordNPC(line.speaker);
+        GameManager.Instance.DialogueHistoryTracker.RecordNPC(line.speaker);
 
         //portrait.sprite = line.speaker.portrait;
         actorName.text = line.speaker.actorName;

@@ -34,11 +34,11 @@ public class NPC_Talk : MonoBehaviour
 
     private void Update() {
         if(Keyboard.current.fKey.wasPressedThisFrame) {
-            if(DialogueManager.Instance.isDialogueActive) {
-                DialogueManager.Instance.AdvanceDialogue();
+            if(GameManager.Instance.DialogueManager.isDialogueActive) {
+                GameManager.Instance.DialogueManager.AdvanceDialogue();
             } else {
                 CheckForNewConversation();
-                DialogueManager.Instance.StartDialogue(currentConversation);
+                GameManager.Instance.DialogueManager.StartDialogue(currentConversation);
             }
         }
     }

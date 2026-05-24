@@ -26,14 +26,14 @@ public class DialogueSO : ScriptableObject
     public bool IsConditionMet() {
         if(requiredNPCs.Length > 0) {
             foreach (var npc in requiredNPCs) {
-                if(!DialogueHistoryTracker.Instance.HasSpokenWith(npc))
+                if(!GameManager.Instance.DialogueHistoryTracker.HasSpokenWith(npc))
                     return false;
             }
         }
 
         if(requiredLocations.Length > 0) {
             foreach(var location in requiredLocations) {
-                if(!LocationHistoryTracker.Instance.HasVisited(location)) {
+                if(!GameManager.Instance.LocationHistoryTracker.HasVisited(location)) {
                     return false;
                 }
             }

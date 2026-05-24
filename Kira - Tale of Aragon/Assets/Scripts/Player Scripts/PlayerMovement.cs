@@ -24,12 +24,16 @@ public class PlayerMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (isKnockedBack == false) {
+        if (isKnockedBack == false && !GameManager.Instance.DialogueManager.isDialogueActive) {
 
             rb.linearVelocity = moveInput * moveSpeed;
         }
-            
-        
+
+        if(GameManager.Instance.DialogueManager.isDialogueActive) {
+            animator.SetBool("isWalking", false);
+            rb.linearVelocity = Vector2.zero;
+        }
+
     }
 
     //movement

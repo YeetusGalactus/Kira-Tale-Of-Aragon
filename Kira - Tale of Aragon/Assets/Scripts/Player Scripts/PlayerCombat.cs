@@ -26,7 +26,7 @@ public class PlayerCombat : MonoBehaviour
     public void Attack(InputAction.CallbackContext context) {
 
         if(context.performed) {
-            if (DialogueManager.Instance.isDialogueActive) {
+            if (GameManager.Instance.DialogueManager.isDialogueActive) {
                 return;
             }
 

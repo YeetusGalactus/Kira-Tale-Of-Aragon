@@ -1,3 +1,5 @@
+using NUnit.Framework;
+using System.Collections.Generic;
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "DialogueSO", menuName = "Dialogue/DialogueNode")]
@@ -17,6 +19,9 @@ public class DialogueSO : ScriptableObject
     //location
     public LocationSO[] requiredLocations;
 
+    [Header("Control Flags")]
+    public bool removeAfterPlay;
+    public List<DialogueSO> removeTheseOnPlay;
 
     public bool IsConditionMet() {
         if(requiredNPCs.Length > 0) {

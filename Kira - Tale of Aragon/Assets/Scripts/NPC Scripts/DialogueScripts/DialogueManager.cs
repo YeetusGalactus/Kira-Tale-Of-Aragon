@@ -46,7 +46,12 @@ public class DialogueManager : MonoBehaviour
     }
 
     public void AdvanceDialogue() {
-        if(dialogueIndex < currentDialogue.lines.Length) {
+        if (choiceButtons[0].gameObject.activeSelf) {
+            choiceButtons[0].onClick.Invoke();
+            return;
+        }
+
+        if (dialogueIndex < currentDialogue.lines.Length) {
             ShowDialogue();
         } else {
             ShowChoices();

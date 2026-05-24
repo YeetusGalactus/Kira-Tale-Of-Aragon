@@ -468,12 +468,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPC_Talk
   interactionAnim: {fileID: 2072938767}
   conversations:
-  - {fileID: 11400000, guid: 4856e4c065132604e9ab26175d07dbbe, type: 2}
   - {fileID: 11400000, guid: fe4ee43cbca270f44b3ea94606982bc9, type: 2}
+  - {fileID: 11400000, guid: 4856e4c065132604e9ab26175d07dbbe, type: 2}
+  - {fileID: 11400000, guid: befca544db451e24a87a0ea45bb0514a, type: 2}
+  - {fileID: 11400000, guid: 3a1e00c8edf2b3244b4de6fd1ea600f6, type: 2}
   - {fileID: 11400000, guid: 375e9cfcbd6ec4643afe7e72c41b4b45, type: 2}
   - {fileID: 11400000, guid: 3a25161ac44a9f744a591c557718cbbd, type: 2}
-  - {fileID: 11400000, guid: 3a1e00c8edf2b3244b4de6fd1ea600f6, type: 2}
-  - {fileID: 11400000, guid: befca544db451e24a87a0ea45bb0514a, type: 2}
+  - {fileID: 11400000, guid: 057eca90f7190e341962a4273127bb75, type: 2}
   currentConversation: {fileID: 0}
 --- !u!58 &113917520
 CircleCollider2D:
@@ -3737,8 +3738,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPC_Talk
   interactionAnim: {fileID: 1483066299}
   conversations:
-  - {fileID: 11400000, guid: a29394ad4d572c44d9e2252089ff0f8f, type: 2}
   - {fileID: 11400000, guid: 990593898b490ae44957410952cf0a5f, type: 2}
+  - {fileID: 11400000, guid: a29394ad4d572c44d9e2252089ff0f8f, type: 2}
   currentConversation: {fileID: 0}
 --- !u!114 &254873455
 MonoBehaviour:

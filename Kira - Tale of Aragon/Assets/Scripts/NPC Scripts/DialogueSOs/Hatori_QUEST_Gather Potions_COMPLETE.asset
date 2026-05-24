@@ -10,14 +10,16 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9b2dad4052768344eb6c3346faca1337, type: 3}
-  m_Name: Hatori Visit Green Hills
+  m_Name: Hatori_QUEST_Gather Potions_COMPLETE
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
-    text: Ah, I see you've visted the green hills.
-  - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
-    text: Go back and kills the zavians
+    text: I see u found the potions, use them carefully
   options: []
   requiredNPCs: []
-  requiredLocations:
-  - {fileID: 11400000, guid: ae7841da830143c4ab4fddaa986afa44, type: 2}
+  requiredItems:
+  - {fileID: 11400000, guid: 52d4a2f7a88194d448a23d1c9ef0a00a, type: 2}
+  requiredLocations: []
+  removeAfterPlay: 1
+  removeTheseOnPlay:
+  - {fileID: 11400000, guid: 4856e4c065132604e9ab26175d07dbbe, type: 2}

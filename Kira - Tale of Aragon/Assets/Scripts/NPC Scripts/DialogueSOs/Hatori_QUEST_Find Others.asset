@@ -10,11 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9b2dad4052768344eb6c3346faca1337, type: 3}
-  m_Name: Hatori still needs NPC 3
+  m_Name: Hatori_QUEST_Find Others
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
-    text: I see you've found NPC 2, find NPC 3 as well.
+    text: Have you seen NPC 2 and NPC 3?
   options: []
-  requiredNPCs:
-  - {fileID: 11400000, guid: 116e1104245f35a42a69a2385585dd55, type: 2}
+  requiredNPCs: []

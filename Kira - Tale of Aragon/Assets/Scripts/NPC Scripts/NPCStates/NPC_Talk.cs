@@ -45,10 +45,24 @@ public class NPC_Talk : MonoBehaviour
 
     private void CheckForNewConversation() {
         for(int i = 0; i < conversations.Count; i++) {
+
             var convo = conversations[i];
+
             if(convo != null && convo.IsConditionMet()) {
-                conversations.RemoveAt(i);
+
                 currentConversation = convo;
+
+                //Remove this if it's one-time only
+                if(convo.removeAfterPlay) {
+                    conversations.RemoveAt(i);
+                }
+
+                //remove other dialogues when quest is completed
+                if(convo.removeTheseOnPlay != null && convo.removeTheseOnPlay.Count > 0) {
+                    foreach( var toRemove in convo.removeTheseOnPlay) {
+                        conversations.Remove(toRemove);
+                    }
+                }
                 break;
             }
         }

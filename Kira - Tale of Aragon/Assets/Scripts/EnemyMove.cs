@@ -59,18 +59,19 @@ public class EnemyMove : MonoBehaviour
                 break;
 
             case EnemyState.Attacking:
-                rb.linearVelocity = Vector2.zero;
+                // rb.linearVelocity = Vector2.zero;
+                navigator.ResetPath();
                 break;
 
             case EnemyState.Idle:
-                rb.linearVelocity = Vector2.zero;
+                // rb.linearVelocity = Vector2.zero;
                 break;
         }
     }
 
     void Patrol() {
         if (patrolPoints.Count == 0) {
-            rb.linearVelocity = Vector2.zero;
+            // rb.linearVelocity = Vector2.zero;
             return;
         }
 
@@ -78,7 +79,8 @@ public class EnemyMove : MonoBehaviour
 
         Vector2 direction = (targetPoint.position - transform.position).normalized;
 
-        rb.linearVelocity = direction * speed;
+        // rb.linearVelocity = direction * speed;
+        navigator.SetDestination(targetPoint.position);
 
         // Flip sprite
         if (direction.x > 0 && facingDirection == -1 ||
@@ -99,7 +101,8 @@ public class EnemyMove : MonoBehaviour
             Flip();
         }
         Vector2 direction = (player.position - transform.position).normalized;
-        rb.linearVelocity = direction * speed;
+        // rb.linearVelocity = direction * speed;
+        navigator.SetDestination(player.position);
     }
 
     private void CheckForPlayer() {

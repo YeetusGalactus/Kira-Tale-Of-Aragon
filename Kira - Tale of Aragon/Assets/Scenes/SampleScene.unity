@@ -4807,6 +4807,10 @@ PrefabInstance:
       propertyPath: itemSO
       value: 
       objectReference: {fileID: 11400000, guid: 52d4a2f7a88194d448a23d1c9ef0a00a, type: 2}
+    - target: {fileID: 5214382606057858165, guid: ea8993c1f4e1fc34c841ef3d20d3b2fd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 9042584173292169085, guid: ea8993c1f4e1fc34c841ef3d20d3b2fd, type: 3}
       propertyPath: m_Name
       value: Healing Potion

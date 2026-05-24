@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b2dad4052768344eb6c3346faca1337, type: 3}
+  m_Name: Greeting with Hatori
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
+    text: Heya there, you must be Kira!
+  - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
+    text: Yea, that's me.
+  - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
+    text: I came out to the port to escort you back to Horai Town, but I guess some
+      Zavians followed me out here too. I can't really take them all on my own, could
+      you help me out?
+  - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
+    text: Sure, but I'm gonna need something more lethal than just my fists...
+  - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
+    text: No problem, you can borrow this spare sword. Here, take it and follow me!
+  - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
+    text: Lead the way...
+  options: []

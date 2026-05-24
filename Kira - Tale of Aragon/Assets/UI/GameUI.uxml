@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="HealthBarBackground" style="flex-grow: 0; background-image: url(&quot;project://database/Assets/Sprites/UI/HealthBarContainer.png?fileID=21300000&amp;guid=ac9028579b06cfd408dd5feb4d4a881c&amp;type=3#HealthBarContainer&quot;); width: 30%; height: 15%; -unity-background-scale-mode: scale-to-fit; top: 2%; left: auto;">
+        <ui:VisualElement name="HealthBarContainer" style="flex-grow: 1; position: absolute; height: 40px; width: 357px; top: 35px; left: 166px;">
+            <ui:VisualElement name="HealthBar" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/UI/HealthBar.png?fileID=-8227546954408941770&amp;guid=04724cd6bf966474aa4eef3766e78263&amp;type=3#HealthBar_0&quot;);"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="CharacterPortrait" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/UI/PlayerProfile.png?fileID=3862262744099011580&amp;guid=3ff67aaac30fdb2499caf3d08a8ef752&amp;type=3#PlayerProfile_0&quot;); -unity-background-scale-mode: scale-to-fit; position: absolute; width: 100%; height: 100%;"/>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84cec83b08173344897c45063f6587de, type: 3}
+  m_Name: Crate
+  m_EditorClassIdentifier: Assembly-CSharp::ItemSO
+  itemName: Crate
+  itemDescription: A box of Goodies
+  icon: {fileID: -1362058913294850930, guid: b3c56aa2983ca5143bf2e8dbe2db7aeb, type: 3}
+  isGold: 0
+  stackSize: 3
+  currentHealth: 0
+  maxHealth: 0
+  speed: 0
+  damage: 0
+  duration: 0

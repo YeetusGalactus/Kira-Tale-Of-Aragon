@@ -1,5 +1,6 @@
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
@@ -22,6 +23,12 @@ public class GameManager : MonoBehaviour
         } else {
             Instance = this;
             DontDestroyOnLoad(gameObject);
+        }
+
+        if(SceneManager.GetActiveScene().name == "LoseScreen") {
+            foreach(var manager in persistentObjects) {
+                manager.SetActive(false);
+            }
         }
     }
 

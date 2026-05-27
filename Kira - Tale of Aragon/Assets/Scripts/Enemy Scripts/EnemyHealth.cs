@@ -7,8 +7,11 @@ public class EnemyHealth : MonoBehaviour
     public int maxHealth;
     protected EntityVFX entityVFX;
 
+    private DropQuestItem dropItems;
+
     private void Awake() {
         entityVFX = GetComponent<EntityVFX>();
+        dropItems = GetComponent<DropQuestItem>();
     }
     private void Start() {
         currentHealth = maxHealth;
@@ -25,6 +28,9 @@ public class EnemyHealth : MonoBehaviour
             currentHealth = maxHealth;
         }
         else if (currentHealth <= 0) {
+            if(dropItems != null) {
+                //dropItems.DropItems();
+            }
             if(name == "Boss") {
                 SceneManager.LoadScene("WinScreen");
             }

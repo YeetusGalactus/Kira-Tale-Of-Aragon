@@ -263,12 +263,12 @@ TextureImporter:
       name: Props_0
       rect:
         serializedVersion: 2
-        x: 1
-        y: 883
-        width: 76
-        height: 138
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2
+        y: 884
+        width: 74
+        height: 136
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -285,12 +285,12 @@ TextureImporter:
       name: Props_1
       rect:
         serializedVersion: 2
-        x: 104
-        y: 884
-        width: 96
-        height: 137
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 105
+        y: 885
+        width: 94
+        height: 135
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -307,12 +307,12 @@ TextureImporter:
       name: Props_2
       rect:
         serializedVersion: 2
-        x: 228
-        y: 896
-        width: 58
-        height: 127
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 229
+        y: 897
+        width: 56
+        height: 125
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -329,12 +329,12 @@ TextureImporter:
       name: Props_3
       rect:
         serializedVersion: 2
-        x: 297
-        y: 897
-        width: 50
-        height: 124
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 298
+        y: 898
+        width: 48
+        height: 122
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -351,12 +351,12 @@ TextureImporter:
       name: Props_4
       rect:
         serializedVersion: 2
-        x: 356
-        y: 774
-        width: 185
-        height: 233
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 357
+        y: 775
+        width: 183
+        height: 231
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -373,12 +373,12 @@ TextureImporter:
       name: Props_5
       rect:
         serializedVersion: 2
-        x: 575
-        y: 927
-        width: 34
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 576
+        y: 928
+        width: 32
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -395,12 +395,12 @@ TextureImporter:
       name: Props_6
       rect:
         serializedVersion: 2
-        x: 608
-        y: 928
-        width: 32
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 609
+        y: 929
+        width: 30
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -417,12 +417,12 @@ TextureImporter:
       name: Props_7
       rect:
         serializedVersion: 2
-        x: 646
-        y: 927
-        width: 56
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 647
+        y: 928
+        width: 54
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -439,12 +439,12 @@ TextureImporter:
       name: Props_8
       rect:
         serializedVersion: 2
-        x: 703
-        y: 927
-        width: 34
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 704
+        y: 928
+        width: 32
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -461,12 +461,12 @@ TextureImporter:
       name: Props_9
       rect:
         serializedVersion: 2
-        x: 260
-        y: 836
-        width: 55
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 261
+        y: 837
+        width: 53
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -483,12 +483,12 @@ TextureImporter:
       name: Props_10
       rect:
         serializedVersion: 2
-        x: 575
-        y: 863
-        width: 34
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 576
+        y: 864
+        width: 32
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -505,12 +505,12 @@ TextureImporter:
       name: Props_11
       rect:
         serializedVersion: 2
-        x: 608
-        y: 864
-        width: 32
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 609
+        y: 865
+        width: 30
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -527,12 +527,12 @@ TextureImporter:
       name: Props_12
       rect:
         serializedVersion: 2
-        x: 646
-        y: 863
-        width: 56
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 647
+        y: 864
+        width: 54
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -549,12 +549,12 @@ TextureImporter:
       name: Props_13
       rect:
         serializedVersion: 2
-        x: 703
-        y: 863
-        width: 34
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 704
+        y: 864
+        width: 32
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -571,12 +571,12 @@ TextureImporter:
       name: Props_14
       rect:
         serializedVersion: 2
-        x: 34
-        y: 835
-        width: 28
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 35
+        y: 836
+        width: 26
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -593,12 +593,12 @@ TextureImporter:
       name: Props_15
       rect:
         serializedVersion: 2
-        x: 97
-        y: 834
-        width: 30
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 98
+        y: 835
+        width: 28
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -615,12 +615,12 @@ TextureImporter:
       name: Props_16
       rect:
         serializedVersion: 2
-        x: 168
-        y: 837
-        width: 19
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 169
+        y: 838
+        width: 17
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -637,12 +637,12 @@ TextureImporter:
       name: Props_17
       rect:
         serializedVersion: 2
-        x: 230
-        y: 836
-        width: 19
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 231
+        y: 837
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -659,12 +659,12 @@ TextureImporter:
       name: Props_18
       rect:
         serializedVersion: 2
-        x: 608
+        x: 647
         y: 800
-        width: 32
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 54
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -681,12 +681,12 @@ TextureImporter:
       name: Props_19
       rect:
         serializedVersion: 2
-        x: 646
-        y: 799
-        width: 56
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 576
+        y: 800
+        width: 32
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -703,12 +703,12 @@ TextureImporter:
       name: Props_20
       rect:
         serializedVersion: 2
-        x: 17
-        y: 767
-        width: 43
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 609
+        y: 801
+        width: 30
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -725,12 +725,12 @@ TextureImporter:
       name: Props_21
       rect:
         serializedVersion: 2
-        x: 575
-        y: 799
-        width: 34
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 704
+        y: 800
+        width: 32
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -747,12 +747,12 @@ TextureImporter:
       name: Props_22
       rect:
         serializedVersion: 2
-        x: 703
-        y: 799
-        width: 34
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 18
+        y: 768
+        width: 41
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -769,12 +769,12 @@ TextureImporter:
       name: Props_23
       rect:
         serializedVersion: 2
-        x: 65
-        y: 767
-        width: 32
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 66
+        y: 768
+        width: 30
+        height: 21
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -791,12 +791,12 @@ TextureImporter:
       name: Props_24
       rect:
         serializedVersion: 2
-        x: 128
-        y: 717
-        width: 59
-        height: 73
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 129
+        y: 718
+        width: 57
+        height: 71
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -813,12 +813,12 @@ TextureImporter:
       name: Props_25
       rect:
         serializedVersion: 2
-        x: 256
-        y: 717
-        width: 59
-        height: 73
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 257
+        y: 718
+        width: 57
+        height: 71
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -835,12 +835,12 @@ TextureImporter:
       name: Props_26
       rect:
         serializedVersion: 2
-        x: 575
-        y: 735
-        width: 34
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 609
+        y: 737
+        width: 30
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -857,12 +857,12 @@ TextureImporter:
       name: Props_27
       rect:
         serializedVersion: 2
-        x: 608
+        x: 647
         y: 736
-        width: 32
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 54
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -879,12 +879,12 @@ TextureImporter:
       name: Props_28
       rect:
         serializedVersion: 2
-        x: 646
-        y: 735
-        width: 56
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 740
+        width: 31
+        height: 21
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -901,12 +901,12 @@ TextureImporter:
       name: Props_29
       rect:
         serializedVersion: 2
-        x: 703
-        y: 735
-        width: 34
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 36
+        y: 737
+        width: 11
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -923,12 +923,12 @@ TextureImporter:
       name: Props_30
       rect:
         serializedVersion: 2
-        x: 0
-        y: 739
-        width: 33
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 45
+        y: 746
+        width: 16
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -945,12 +945,12 @@ TextureImporter:
       name: Props_31
       rect:
         serializedVersion: 2
-        x: 35
-        y: 736
-        width: 13
+        x: 73
+        y: 741
+        width: 15
         height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -967,12 +967,12 @@ TextureImporter:
       name: Props_32
       rect:
         serializedVersion: 2
-        x: 44
-        y: 745
-        width: 18
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 204
+        y: 709
+        width: 40
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -989,12 +989,12 @@ TextureImporter:
       name: Props_33
       rect:
         serializedVersion: 2
-        x: 72
-        y: 740
-        width: 17
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 332
+        y: 709
+        width: 40
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1011,12 +1011,12 @@ TextureImporter:
       name: Props_34
       rect:
         serializedVersion: 2
-        x: 203
-        y: 708
-        width: 42
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 576
+        y: 736
+        width: 32
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1033,12 +1033,12 @@ TextureImporter:
       name: Props_35
       rect:
         serializedVersion: 2
-        x: 331
-        y: 708
-        width: 42
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 704
+        y: 736
+        width: 32
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1055,12 +1055,12 @@ TextureImporter:
       name: Props_36
       rect:
         serializedVersion: 2
-        x: 17
-        y: 703
-        width: 43
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 18
+        y: 704
+        width: 41
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1077,12 +1077,12 @@ TextureImporter:
       name: Props_37
       rect:
         serializedVersion: 2
-        x: 65
-        y: 703
-        width: 32
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 66
+        y: 704
+        width: 30
+        height: 21
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1099,12 +1099,12 @@ TextureImporter:
       name: Props_38
       rect:
         serializedVersion: 2
-        x: 575
-        y: 671
-        width: 34
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 609
+        y: 673
+        width: 30
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1121,12 +1121,12 @@ TextureImporter:
       name: Props_39
       rect:
         serializedVersion: 2
-        x: 608
+        x: 647
         y: 672
-        width: 32
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 54
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1143,12 +1143,12 @@ TextureImporter:
       name: Props_40
       rect:
         serializedVersion: 2
-        x: 646
-        y: 671
-        width: 56
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 676
+        width: 31
+        height: 21
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1165,12 +1165,12 @@ TextureImporter:
       name: Props_41
       rect:
         serializedVersion: 2
-        x: 703
-        y: 671
-        width: 34
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 36
+        y: 673
+        width: 11
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1187,12 +1187,12 @@ TextureImporter:
       name: Props_42
       rect:
         serializedVersion: 2
-        x: 0
-        y: 675
-        width: 33
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 45
+        y: 682
+        width: 16
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1209,12 +1209,12 @@ TextureImporter:
       name: Props_43
       rect:
         serializedVersion: 2
-        x: 35
-        y: 672
-        width: 13
+        x: 73
+        y: 677
+        width: 15
         height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1231,12 +1231,12 @@ TextureImporter:
       name: Props_44
       rect:
         serializedVersion: 2
-        x: 44
-        y: 681
-        width: 18
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 129
+        y: 622
+        width: 57
+        height: 71
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1253,12 +1253,12 @@ TextureImporter:
       name: Props_45
       rect:
         serializedVersion: 2
-        x: 72
-        y: 676
-        width: 17
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 257
+        y: 622
+        width: 57
+        height: 71
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1275,12 +1275,12 @@ TextureImporter:
       name: Props_46
       rect:
         serializedVersion: 2
-        x: 128
-        y: 621
-        width: 59
-        height: 73
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 576
+        y: 672
+        width: 32
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1297,12 +1297,12 @@ TextureImporter:
       name: Props_47
       rect:
         serializedVersion: 2
-        x: 256
-        y: 621
-        width: 59
-        height: 73
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 704
+        y: 672
+        width: 32
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1319,12 +1319,12 @@ TextureImporter:
       name: Props_48
       rect:
         serializedVersion: 2
-        x: 203
-        y: 612
-        width: 42
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 204
+        y: 613
+        width: 40
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1341,12 +1341,12 @@ TextureImporter:
       name: Props_49
       rect:
         serializedVersion: 2
-        x: 331
-        y: 612
-        width: 42
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 332
+        y: 613
+        width: 40
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1363,7 +1363,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 70be591e8105f084692fe68a39ede712
     internalID: 0
     vertices: []
     indices: 
@@ -1371,7 +1371,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Props_0: 7265313343042191254
       Props_1: -4871644234308700824

@@ -14,13 +14,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
-    text: Nice, you got them. The town is just north east of here. When you get there
-      you should talk to Watanabe. She could also use your help.
+    text: 'Nice, you got them. The town is just north east of here. Follow the dirt
+      path and take a right at the fork. '
   - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
-    text: Take this crate to the town, I'm going to check on something before I head
-      back.
+    text: When you get there you should talk to Watanabe. She could also use your
+      help.
+  - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
+    text: Also, open the crate. There are some new shoes in there that you can use.
+      I'm going to check on something before I head back.
   - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
-    text: Ok, good luck
+    text: Ok thank you!
+  - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
+    text: Stay safe out there!
   options: []
   requiredNPCs: []
   requiredItems:

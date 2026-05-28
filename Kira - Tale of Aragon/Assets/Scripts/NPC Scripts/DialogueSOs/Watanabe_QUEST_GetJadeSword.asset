@@ -33,10 +33,15 @@ MonoBehaviour:
     text: There is said to be a powerful weapon there that is capable of slicing
       even mountains in half!
   - speaker: {fileID: 11400000, guid: 116e1104245f35a42a69a2385585dd55, type: 2}
-    text: Can you bring it back to me? It might be the only way to drive the Zavians
-      out of their outpost. Also do NOT use the weapon before I break it's seal!
+    text: 'Can you bring it back to me? It might be the only way to drive the Zavians
+      out of their outpost. Here, take these potions you''ll definitely need them
+      later. '
   - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
-    text: I'm on it.
+    text: Thank you, I'm on it.
+  - speaker: {fileID: 11400000, guid: 116e1104245f35a42a69a2385585dd55, type: 2}
+    text: Also do NOT use the weapon before I break it's seal! Ok?
+  - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
+    text: Understood
   options: []
   requiredNPCs: []
   requiredItems: []

@@ -31,7 +31,7 @@ public class EnemyHealth : MonoBehaviour
             if(dropItems != null) {
                 //dropItems.DropItems();
             }
-            if(name == "Boss") {
+            if(gameObject.tag == "Boss") {
                 SceneManager.LoadScene("WinScreen");
             }
             Destroy(gameObject);

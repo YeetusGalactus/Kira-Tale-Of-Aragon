@@ -20,11 +20,11 @@ public class InventoryManager : MonoBehaviour
 
 
     public void Awake() {
-        if(Instance == null) {
-            Instance = this;
-            DontDestroyOnLoad(gameObject);
-        }else {
+        if (Instance != null) {
             Destroy(gameObject);
+            return;
+        } else {
+            Instance = this;
         }
     }
 

@@ -270,8 +270,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyMove
   attackRange: 1
   speed: 1
-  attackCooldown: 1.2
-  playerDetectRange: 2.94
+  attackCooldown: 1.5
+  playerDetectRange: 3
   detectionPoint: {fileID: 809149276961621371}
   playerLayer:
     serializedVersion: 2

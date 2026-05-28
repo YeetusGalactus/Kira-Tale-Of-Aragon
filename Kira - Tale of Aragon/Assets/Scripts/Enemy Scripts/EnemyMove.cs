@@ -35,10 +35,12 @@ public class EnemyMove : MonoBehaviour
     void Start() {
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
-        ChangeState(EnemyState.Idle);
         navigator.updateRotation = false;
         navigator.updateUpAxis = false;
         initialPosition = new Vector2(-9999, -9999);
+        ChangeState(EnemyState.Idle);
+        navigator.updatePosition = true;
+        navigator.speed = speed;
     }
 
     // Update is called once per frame
@@ -58,11 +60,16 @@ public class EnemyMove : MonoBehaviour
 
             case EnemyState.Attacking:
                 // rb.linearVelocity = Vector2.zero;
+                if (Vector2.Distance(transform.position, player.position) > attackRange) {
+                    ChangeState(EnemyState.Chasing);
+                }
                 navigator.ResetPath();
                 break;
 
             case EnemyState.Idle:
-                // rb.linearVelocity = Vector2.zero;
+                //navigator.ResetPath();
+                //rb.linearVelocity = Vector2.zero;
+                
                 break;
         }
     }
@@ -120,6 +127,9 @@ public class EnemyMove : MonoBehaviour
         } else {
             player = null;
 
+            navigator.ResetPath();
+            rb.linearVelocity = Vector2.zero;
+
             if (patrolPoints.Count == 0) {
                 ChangeState(EnemyState.Idle);
             } else {
@@ -144,6 +154,12 @@ public class EnemyMove : MonoBehaviour
     }
 
     public void ChangeState(EnemyState newState) {
+
+        //if (enemyState == newState) {
+        //    return;
+        //}
+            
+
         if (enemyState == EnemyState.Idle) {
             anim.SetBool("isIdle", false);
         } else if (enemyState == EnemyState.Chasing) {
@@ -170,14 +186,12 @@ public class EnemyMove : MonoBehaviour
 
 
 
-    //[ExecuteAlways]
-    //public void OnDrawGizmos() {
-    //    Gizmos.color = Color.blue;
-    //    // Draws a wire sphere at the object's position
-    //    Gizmos.DrawWireSphere(transform.position, playerDetectRange);
+    [ExecuteAlways]
+    public void OnDrawGizmos() {
+        Gizmos.color = Color.blue;
+        // Draws a wire sphere at the object's position
+        Gizmos.DrawWireSphere(transform.position, playerDetectRange);
 
-    //    Gizmos.color = Color.red;
 
-    //    Gizmos.DrawWireSphere(transform.position, minDistanceFromPlayer + attackExitBuffer);
-    //}
+    }
 }

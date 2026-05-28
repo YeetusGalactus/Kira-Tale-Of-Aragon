@@ -16,8 +16,9 @@ MonoBehaviour:
   itemDescription: The standard issue sword used by Horaian Knights
   icon: {fileID: -4213900190295367651, guid: fcaaecd529e98644cb44d48bb1fa54e0, type: 3}
   isGold: 0
+  stackSize: 3
   currentHealth: 0
   maxHealth: 0
   speed: 0
-  damage: 5
+  damage: 3
   duration: 0

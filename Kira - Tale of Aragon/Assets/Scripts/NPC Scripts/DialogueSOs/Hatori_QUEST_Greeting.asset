@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b2dad4052768344eb6c3346faca1337, type: 3}
+  m_Name: Hatori_QUEST_Greeting
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
+    text: Damn, Looks like some Zavians followed me out here. How am I going to get
+      back now?
+  - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
+    text: Zavians?
+  - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
+    text: You've never heard of the Zavians? They're Warlord Ryo's army. A regiment
+      lead by general Oda is posted just east of here.
+  - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
+    text: Never heard of them
+  - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
+    text: 'You must be new to Horai then, I''m Hatori by the way. '
+  - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
+    text: Hey, Do you think you can get those Zavians off of my stuff and help me
+      get back to the town?
+  - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
+    text: Sure thing
+  - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
+    text: 'Thank you. Here, take this sword and this potion, help me defeat the raid
+      party, and I''ll tell you how to get to the there. '
+  - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
+    text: The town "was" the safest place in Horai Coast.
+  options: []
+  requiredNPCs: []
+  requiredItems: []
+  requiredLocations: []
+  removeAfterPlay: 0
+  removeTheseOnPlay: []

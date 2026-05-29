@@ -41,7 +41,7 @@ MonoBehaviour:
   - speaker: {fileID: 11400000, guid: 116e1104245f35a42a69a2385585dd55, type: 2}
     text: Also do NOT use the weapon before I break it's seal! Ok?
   - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
-    text: Understood
+    text: Understood.
   options: []
   requiredNPCs: []
   requiredItems: []

@@ -22,19 +22,19 @@ MonoBehaviour:
     text: You've never heard of the Zavians? They're Warlord Ryo's army. A regiment
       lead by general Oda is posted just east of here.
   - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
-    text: Never heard of them
+    text: Never heard of them.
   - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
     text: 'You must be new to Horai then, I''m Hatori by the way. '
   - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
     text: Hey, Do you think you can get those Zavians off of my stuff and help me
       get back to the town?
   - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
-    text: Sure thing
+    text: Sure thing.
   - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
     text: 'Thank you. Here, take this sword and this potion, help me defeat the raid
-      party, and I''ll tell you how to get to the there. '
+      party, and I''ll tell you how to get there. '
   - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
-    text: The town "was" the safest place in Horai Coast.
+    text: The town "was" the safest place in Horai-Coast.
   options: []
   requiredNPCs: []
   requiredItems: []

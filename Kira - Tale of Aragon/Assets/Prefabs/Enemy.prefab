@@ -40,6 +40,7 @@ Transform:
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1238422332398574023}
+  - {fileID: 7112852066540843221}
   - {fileID: 809149276961621371}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -92,7 +93,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7384290322352760091, guid: 1b947c8fb968d4a4c97f95a8a08b3e3a, type: 3}
+  m_Sprite: {fileID: 2706809393961409561, guid: 8a4be92c2048d1b41b11eace56616dbe, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -163,8 +164,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.05569943, y: -0.059984062}
-  m_Size: {x: 0.34567443, y: 0.5941787}
+  m_Offset: {x: 0, y: 0.55}
+  m_Size: {x: 0.52186525, y: 1.096648}
   m_Direction: 0
 --- !u!114 &7891521947579901074
 MonoBehaviour:
@@ -268,11 +269,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 27ff22153d8a8f94d86354b84dee761c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyMove
-  attackRange: 1
+  attackRange: 1.4
   speed: 1
-  attackCooldown: 1.5
-  playerDetectRange: 3
+  attackCooldown: 2
+  playerDetectRange: 2.58
   detectionPoint: {fileID: 809149276961621371}
+  combatPoint: {fileID: 7112852066540843221}
   playerLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -318,7 +320,7 @@ Transform:
   m_GameObject: {fileID: 8136551918864316761}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.758, y: 0, z: 0}
+  m_LocalPosition: {x: 0.528, y: 0.539, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -349,7 +351,38 @@ Transform:
   m_GameObject: {fileID: 8748706292846766457}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.218, y: 0, z: 0}
+  m_LocalPosition: {x: 0.212, y: 0.539, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3431282055420744553}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &9103353463730536662
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7112852066540843221}
+  m_Layer: 6
+  m_Name: CombatPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7112852066540843221
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9103353463730536662}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.212, y: 0.539, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

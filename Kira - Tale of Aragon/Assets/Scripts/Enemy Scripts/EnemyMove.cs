@@ -15,6 +15,7 @@ public class EnemyMove : MonoBehaviour
     public float attackCooldown = 2;
     public float playerDetectRange = 5;
     public Transform detectionPoint;
+    public Transform combatPoint;
     public LayerMask playerLayer;
 
     private float attackCooldownTimer;
@@ -60,7 +61,7 @@ public class EnemyMove : MonoBehaviour
 
             case EnemyState.Attacking:
                 // rb.linearVelocity = Vector2.zero;
-                if (Vector2.Distance(transform.position, player.position) > attackRange) {
+                if (Vector2.Distance(combatPoint.position, player.position) > attackRange) {
                     ChangeState(EnemyState.Chasing);
                 }
                 navigator.ResetPath();
@@ -117,11 +118,11 @@ public class EnemyMove : MonoBehaviour
         if (hits.Length > 0) {
             player = hits[0].transform;
 
-            if (Vector2.Distance(transform.position, player.position) < attackRange && attackCooldownTimer <= 0) {
+            if (Vector2.Distance(combatPoint.position, player.position) < attackRange && attackCooldownTimer <= 0) {
                 attackCooldownTimer = attackCooldown;
                 ChangeState(EnemyState.Attacking);
 
-            } else if (Vector2.Distance(transform.position, player.position) > attackRange && enemyState != EnemyState.Attacking) {
+            } else if (Vector2.Distance(combatPoint.position, player.position) > attackRange && enemyState != EnemyState.Attacking) {
                 ChangeState(EnemyState.Chasing);
             }
         } else {
@@ -187,11 +188,50 @@ public class EnemyMove : MonoBehaviour
 
 
     [ExecuteAlways]
-    public void OnDrawGizmos() {
+    private void OnDrawGizmos() {
+        // Detection range
         Gizmos.color = Color.blue;
-        // Draws a wire sphere at the object's position
-        Gizmos.DrawWireSphere(transform.position, playerDetectRange);
 
+        Vector3 detectPos = detectionPoint != null
+            ? detectionPoint.position
+            : transform.position;
 
+        Gizmos.DrawWireSphere(detectPos, playerDetectRange);
+
+        // Attack range
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireSphere(combatPoint.position, attackRange);
+
+        // Detection point marker
+        Gizmos.color = Color.cyan;
+        Gizmos.DrawSphere(detectPos, 0.1f);
+
+        // Patrol points + path lines
+        if (patrolPoints != null && patrolPoints.Count > 0) {
+            Gizmos.color = Color.green;
+
+            for (int i = 0; i < patrolPoints.Count; i++) {
+                if (patrolPoints[i] == null)
+                    continue;
+
+                // Draw patrol point
+                Gizmos.DrawSphere(patrolPoints[i].position, 0.15f);
+
+                // Draw line to next patrol point
+                Transform current = patrolPoints[i];
+                Transform next = patrolPoints[(i + 1) % patrolPoints.Count];
+
+                if (next != null) {
+                    Gizmos.DrawLine(current.position, next.position);
+                }
+            }
+        }
+
+        // Draw current nav destination
+        if (navigator != null && navigator.hasPath) {
+            Gizmos.color = Color.yellow;
+            Gizmos.DrawLine(transform.position, navigator.destination);
+            Gizmos.DrawSphere(navigator.destination, 0.12f);
+        }
     }
 }

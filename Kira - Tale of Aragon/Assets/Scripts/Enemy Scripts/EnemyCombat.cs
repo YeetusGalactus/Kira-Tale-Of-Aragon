@@ -17,4 +17,22 @@ public class EnemyCombat : MonoBehaviour
             hits[0].GetComponent<PlayerMovement>().Knockback(transform, knockbackForce, stunTime);
         }
     }
+
+    private void OnDrawGizmos() {
+        // Make sure attack point exists
+        if (attackPoint == null)
+            return;
+
+        // Attack range
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireSphere(attackPoint.position, weaponRange);
+
+        // Attack point marker
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawSphere(attackPoint.position, 0.1f);
+
+        // Optional: draw attack direction line
+        Gizmos.color = Color.magenta;
+        Gizmos.DrawLine(transform.position, attackPoint.position);
+    }
 }

@@ -40,6 +40,7 @@ Transform:
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1238422332398574023}
+  - {fileID: 2644714206644464334}
   - {fileID: 809149276961621371}
   - {fileID: 3833491112045841678}
   m_Father: {fileID: 0}
@@ -199,8 +200,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8bd391ffb9bdc924ea601d7dee4b5425, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  currentHealth: 20
-  maxHealth: 20
+  currentHealth: 25
+  maxHealth: 25
 --- !u!114 &419410627659168226
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -269,11 +270,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 27ff22153d8a8f94d86354b84dee761c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyMove
-  attackRange: 1.5
+  attackRange: 2.05
   speed: 1.5
-  attackCooldown: 3
+  attackCooldown: 3.5
   playerDetectRange: 4
   detectionPoint: {fileID: 809149276961621371}
+  combatPoint: {fileID: 2644714206644464334}
   playerLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -385,6 +387,37 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &7763371590146755169
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2644714206644464334}
+  m_Layer: 6
+  m_Name: CombatPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2644714206644464334
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7763371590146755169}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.368, y: 0.866, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3431282055420744553}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &8136551918864316761
 GameObject:
   m_ObjectHideFlags: 0

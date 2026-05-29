@@ -29,7 +29,7 @@ public class MusicPlayerManager : MonoBehaviour
 
         if(defaultMusic != null) {
             speakerA.clip = defaultMusic;
-            speakerA.volume = 1f;
+            speakerA.volume = 0.15f;
             speakerA.Play();
         }
 
@@ -104,7 +104,7 @@ public class MusicPlayerManager : MonoBehaviour
             float progress = timer / fadeDuration;
 
             from.volume = Mathf.Lerp(fromStart, 0f, progress);
-            to.volume = Mathf.Lerp(toStart, 1f, progress);
+            to.volume = Mathf.Lerp(toStart, 0.15f, progress);
 
             yield return null;
 

@@ -5,7 +5,7 @@ public class DialogueHistoryTracker : MonoBehaviour
   
     private readonly HashSet<ActorSO> spokenNPCs = new HashSet<ActorSO>();
 
-    
+    private readonly HashSet<DialogueSO> rewardedDialogues = new HashSet<DialogueSO>();
 
 
     public void RecordNPC(ActorSO actorSO) {
@@ -16,5 +16,15 @@ public class DialogueHistoryTracker : MonoBehaviour
 
     public bool HasSpokenWith(ActorSO actorSO) {
         return spokenNPCs.Contains(actorSO);
+    }
+
+
+
+    public void RecordReward(DialogueSO dialogueSO) {
+        rewardedDialogues.Add(dialogueSO);
+    }
+
+    public bool HasRecievedReward(DialogueSO dialogueSO) {
+        return rewardedDialogues.Contains(dialogueSO);
     }
 }

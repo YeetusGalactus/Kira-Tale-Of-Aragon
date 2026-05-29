@@ -43,6 +43,9 @@ MonoBehaviour:
   - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
     text: Understood.
   options: []
+  rewards:
+  - item: {fileID: 11400000, guid: 52d4a2f7a88194d448a23d1c9ef0a00a, type: 2}
+    quantity: 3
   requiredNPCs: []
   requiredItems: []
   requiredLocations: []

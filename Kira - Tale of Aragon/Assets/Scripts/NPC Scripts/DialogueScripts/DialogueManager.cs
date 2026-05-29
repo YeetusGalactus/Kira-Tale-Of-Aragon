@@ -84,6 +84,9 @@ public class DialogueManager : MonoBehaviour
     }
 
     private void EndDialogue() {
+
+        GiveDialogueRewards();
+
         dialogueIndex = 0;
         isDialogueActive = false;
         ClearChoices();
@@ -119,5 +122,27 @@ public class DialogueManager : MonoBehaviour
         }
     }
 
+
+    private void GiveDialogueRewards() {
+        if(currentDialogue == null) {
+            return;
+        }
+
+        if(GameManager.Instance.DialogueHistoryTracker.HasRecievedReward(currentDialogue)) {
+            return;
+        }
+        if(currentDialogue.rewards == null || currentDialogue.rewards.Length == 0) {
+            return;
+        }
+
+        foreach (var reward in currentDialogue.rewards) {
+            if(reward.item != null && reward.quantity > 0) {
+                InventoryManager.Instance.AddItem(reward.item, reward.quantity);
+            }
+        }
+
+        GameManager.Instance.DialogueHistoryTracker.RecordReward(currentDialogue);
+
+    }
 
 }

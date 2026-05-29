@@ -71,7 +71,7 @@ public class InventoryManager : MonoBehaviour
             if(slot.itemSO == null) {
                 int amountToAdd = Mathf.Min(itemSO.stackSize, quantity);
                 slot.itemSO = itemSO;
-                slot.quantity = quantity;
+                slot.quantity = amountToAdd;
                 slot.UpdateUI();
                 return;
             }

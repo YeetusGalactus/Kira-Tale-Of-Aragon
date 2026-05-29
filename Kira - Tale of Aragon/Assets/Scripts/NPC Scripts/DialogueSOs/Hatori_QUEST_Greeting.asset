@@ -31,11 +31,14 @@ MonoBehaviour:
   - speaker: {fileID: 11400000, guid: 8be056a6d01aa0141b80a49585250b5f, type: 2}
     text: Sure thing.
   - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
-    text: 'Thank you. Here, take this sword and this potion, help me defeat the raid
-      party, and I''ll tell you how to get there. '
-  - speaker: {fileID: 11400000, guid: a04ea8b0fa03e244b857a9ebf3716a95, type: 2}
-    text: The town "was" the safest place in Horai-Coast.
+    text: 'Thank you. Here, take this sword and these potions, help me defeat the
+      raid party, and I''ll tell you how to get there. '
   options: []
+  rewards:
+  - item: {fileID: 11400000, guid: b92ad569b8689b54c80dbd7c8d5e3e81, type: 2}
+    quantity: 1
+  - item: {fileID: 11400000, guid: 52d4a2f7a88194d448a23d1c9ef0a00a, type: 2}
+    quantity: 3
   requiredNPCs: []
   requiredItems: []
   requiredLocations: []

@@ -7,6 +7,7 @@ public class DialogueSO : ScriptableObject
 {
     public DialogueLine[] lines;
     public DialogueOption[] options;
+    public DialogueReward[] rewards;
 
     [Header("Conditional Requirements (Optional)")]
     //actors
@@ -63,4 +64,11 @@ public class DialogueOption
 {
     public string optionText;
     public DialogueSO nextDialogue;
+}
+
+[System.Serializable]
+public class DialogueReward
+{
+    public ItemSO item;
+    public int quantity;
 }

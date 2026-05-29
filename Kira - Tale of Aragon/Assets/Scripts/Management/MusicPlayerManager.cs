@@ -1,5 +1,7 @@
+using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 
 public class MusicPlayerManager : MonoBehaviour
 {
@@ -8,36 +10,109 @@ public class MusicPlayerManager : MonoBehaviour
     public AudioClip fightMusic;
     public AudioClip shrineMusic;
     public AudioClip townMusic;
-    private AudioSource speaker;
+
+    public AudioSource speakerA;
+    public AudioSource speakerB;
+    private AudioSource activeSpeaker;
+
+    private int enemiesInRange = 0;
+    private Coroutine musicRoutine;
+    public float fadeDuration = 1.5f;
+
 
     private void Start() {
-        speaker = GetComponent<AudioSource>();
-        defaultMusic = speaker.clip;
+
+        speakerA.loop = true;
+        speakerB.loop = true;
+
+        activeSpeaker = speakerA;
+
+        if(defaultMusic != null) {
+            speakerA.clip = defaultMusic;
+            speakerA.volume = 1f;
+            speakerA.Play();
+        }
+
+        
+    }
+
+    private void PlayMusic(AudioClip clip) {
+        if(clip == null) {
+            return;
+        }
+
+        if(activeSpeaker.clip == clip) {
+            return;
+        }
+
+        if(musicRoutine != null) {
+            StopCoroutine(musicRoutine);
+        }
+
+        AudioSource newSource = (activeSpeaker == speakerA) ? speakerB : speakerA;
+
+        newSource.clip = clip;
+        newSource.volume = 0;
+        newSource.Play();
+
+        musicRoutine = StartCoroutine(CrossFade(activeSpeaker, newSource));
     }
 
     private void OnTriggerEnter2D(Collider2D collision) {
         if(collision.CompareTag("Boss")) {
-            speaker.clip = BattleMusic;
-            speaker.Play();
+            PlayMusic(BattleMusic);
         }
         if (collision.CompareTag("Enemy")) {
-            speaker.clip = fightMusic;
-            speaker.Play();
+            enemiesInRange++;
+            if(enemiesInRange == 1) {
+                PlayMusic(fightMusic);
+            }
+            
         }
         if (collision.CompareTag("Shrine")) {
-            speaker.clip = shrineMusic;
-            speaker.Play();
+            PlayMusic(shrineMusic);
         }
         if (collision.CompareTag("Town")) {
-            speaker.clip = townMusic;
-            speaker.Play();
+            PlayMusic(townMusic);
         }
     }
 
     private void OnTriggerExit2D(Collider2D collision) {
-        if (collision.CompareTag("Boss") || collision.CompareTag("Enemy") || collision.CompareTag("Shrine") || collision.CompareTag("Town")) {
-            speaker.clip = defaultMusic;
-            speaker.Play();
+
+        if(collision.CompareTag("Enemy")) {
+            enemiesInRange = Mathf.Max(0, enemiesInRange - 1);
+
+            if(enemiesInRange == 0) {
+                PlayMusic(defaultMusic);
+            }
         }
+
+        if (collision.CompareTag("Boss") || collision.CompareTag("Shrine") || collision.CompareTag("Town")) {
+            PlayMusic(defaultMusic);
+        }
+    }
+
+    IEnumerator CrossFade(AudioSource from, AudioSource to) {
+
+        float timer = 0f;
+
+        float fromStart = from.volume;
+        float toStart = to.volume;
+
+        while(timer < fadeDuration) {
+            timer += Time.deltaTime;
+            float progress = timer / fadeDuration;
+
+            from.volume = Mathf.Lerp(fromStart, 0f, progress);
+            to.volume = Mathf.Lerp(toStart, 1f, progress);
+
+            yield return null;
+
+        }
+
+        from.Stop();
+        from.volume = 0;
+
+        activeSpeaker = to;
     }
 }

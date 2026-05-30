@@ -131935,6 +131935,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: ForMiniMap
       objectReference: {fileID: 0}
+    - target: {fileID: 7722528482149462738, guid: 33d65750f069368449bfc8a057d77bee, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7722528482149462738, guid: 33d65750f069368449bfc8a057d77bee, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 7722528482149462738, guid: 33d65750f069368449bfc8a057d77bee, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
     - target: {fileID: 8580237362237354275, guid: 33d65750f069368449bfc8a057d77bee, type: 3}
       propertyPath: m_Pivot.x
       value: 0

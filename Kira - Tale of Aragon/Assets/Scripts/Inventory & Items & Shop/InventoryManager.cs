@@ -1,6 +1,4 @@
-using JetBrains.Annotations;
 using UnityEngine;
-using static UnityEditor.Timeline.Actions.MenuPriority;
 using TMPro;
 
 public class InventoryManager : MonoBehaviour
